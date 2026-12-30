@@ -1,0 +1,6 @@
+node_modules/
+.nitro/
+.DS_Store
+**/xcuserdata/
+src/lessons.json
+src/lib/config.ts
